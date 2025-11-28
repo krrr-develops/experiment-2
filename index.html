@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html ng-app="myApp">
+<head>
+    <title>Experiment 2 - AngularJS Basics</title>
+    <!-- AngularJS 1.x CDN -->
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.3/angular.min.js"></script>
+</head>
+<body>
+
+<h2>Experiment 2: AngularJS Basics</h2>
+
+<div ng-controller="myCtrl">
+    <p>Enter your name: <input type="text" ng-model="name"></p>
+    <p>Hello, {{name}}!</p>
+
+    <p>Click the button to increment counter:</p>
+    <button ng-click="count = count + 1">Increment</button>
+    <p>Counter: {{count}}</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
